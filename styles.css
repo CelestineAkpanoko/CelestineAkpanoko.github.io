@@ -1,0 +1,220 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    line-height: 1.5;
+    color: #222;
+    background-color: #fff;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+/* Header */
+header {
+    background-color: #fff;
+    border-bottom: 2px solid #000;
+    padding: 30px 0 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #000;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: #444;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.links a {
+    color: #0066cc;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+/* Main Content */
+main {
+    padding: 30px 0 20px;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+h2 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: #000;
+    font-weight: 600;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+/* Project Cards */
+.project-card {
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.project-card:last-child {
+    border-bottom: none;
+}
+
+.project-content h3 {
+    color: #000;
+    margin-bottom: 8px;
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+.project-content p {
+    color: #333;
+    margin-bottom: 8px;
+    text-align: justify;
+}
+
+.project-links {
+    margin-top: 8px;
+}
+
+.project-links a {
+    display: inline;
+    color: #0066cc;
+    text-decoration: none;
+    font-size: 0.9rem;
+    margin-right: 15px;
+}
+
+.project-links a:hover {
+    text-decoration: underline;
+}
+
+.project-links a::before {
+    content: "[";
+}
+
+.project-links a::after {
+    content: "]";
+}
+
+/* Production Card */
+.production-card {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-left: 3px solid #000;
+}
+
+.badge {
+    background-color: #000;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 0.75rem;
+    font-weight: normal;
+    margin-left: 8px;
+    font-family: sans-serif;
+}
+
+/* Publications */
+.publications-list {
+    display: block;
+}
+
+.publication {
+    margin-bottom: 15px;
+    padding-left: 20px;
+    text-indent: -20px;
+}
+
+.publication a {
+    text-decoration: none;
+}
+
+.publication a:hover h4 {
+    color: #0066cc;
+    text-decoration: underline;
+}
+
+.publication h4 {
+    color: #000;
+    margin-bottom: 3px;
+    font-size: 1rem;
+    font-weight: 600;
+    display: inline;
+    transition: color 0.2s ease;
+}
+
+.authors {
+    color: #444;
+    font-style: normal;
+    font-size: 0.9rem;
+    display: block;
+    margin-left: 20px;
+    text-indent: 0;
+}
+
+.venue {
+    color: #666;
+    font-size: 0.9rem;
+    font-style: italic;
+    display: block;
+    margin-left: 20px;
+    text-indent: 0;
+}
+
+.citations {
+    color: #0066cc;
+    font-weight: normal;
+    font-size: 0.85rem;
+    display: block;
+    margin-left: 20px;
+    text-indent: 0;
+}
+
+/* Footer */
+footer {
+    background-color: #fff;
+    border-top: 1px solid #ccc;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px;
+}
+
+footer p {
+    font-size: 0.85rem;
+    color: #666;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+    
+    h2 {
+        font-size: 1.2rem;
+    }
+    
+    .container {
+        padding: 0 20px;
+    }
+}
